@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-irma-naranja: #ff532b;
+  --color-irma-verde: #1f3529;
+  --color-irma-crema: #f5f0eb;
+  --color-irma-blanco: #ffffff;
+  --color-irma-negro: #000000;
+
+  --color-sabor-limon: #a5bc52;
+  --color-sabor-limon-oscuro: #1f3529;
+  --color-sabor-frutos-rojos: #604041;
+  --color-sabor-frutos-rojos-claro: #bf8081;
+  --color-sabor-naranja-pomelo: #ff532b;
+  --color-sabor-naranja-claro: #ffb8a2;
+  --color-sabor-tonica: #ffd84b;
+  --color-sabor-cola: #f71b00;
+
+  --text-display: 6rem;
+  --text-display--line-height: 0.85;
+  --text-display--letter-spacing: -0.02em;
+
+  --text-display-lg: 8rem;
+  --text-display-lg--line-height: 0.85;
+  --text-display-lg--letter-spacing: -0.02em;
+
+  --text-display-xl: 12rem;
+  --text-display-xl--line-height: 0.8;
+  --text-display-xl--letter-spacing: -0.03em;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-anton);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.label-tag {
+  @apply inline-block -rotate-2 px-[0.6em] py-[0.2em] font-bold uppercase;
+}
+
+.label-tag-verde {
+  @apply bg-irma-verde text-irma-blanco;
+}
+
+.label-tag-naranja {
+  @apply bg-irma-naranja text-irma-blanco;
+}
+
+.dot-pattern {
+  background-image: radial-gradient(
+    color-mix(in srgb, var(--color-irma-verde) 15%, transparent) 1.5px,
+    transparent 1.5px
+  );
+  background-size: 18px 18px;
+}
