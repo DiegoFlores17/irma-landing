@@ -15,10 +15,10 @@ export default function Cover() {
         transition={{ duration: 0.8, ease: "easeOut" }}
       >
         <Image
-          src="/assets/logo-lata.png"
+          src="/assets/logo.png"
           alt="IRMA — Más burbujas, menos drama"
-          width={530}
-          height={709}
+          width={5022}
+          height={6725}
           priority
           className="h-[50vh] w-auto sm:h-[60vh]"
         />

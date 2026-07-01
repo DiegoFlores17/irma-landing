@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 
 export default function Hero() {
   return (
-    <section className="relative flex h-screen w-full items-center justify-center overflow-hidden bg-[linear-gradient(to_right,_var(--color-irma-naranja)_50%,_var(--color-irma-verde)_50%)] px-6">
+    <section className="relative flex min-h-[62vh] w-full items-center justify-center overflow-hidden bg-[linear-gradient(to_right,_var(--color-irma-naranja)_50%,_var(--color-irma-verde)_50%)] px-6 md:h-screen md:min-h-0">
       <motion.div
         initial={{ opacity: 0, scale: 0.8 }}
         animate={{ opacity: 1, scale: 1 }}

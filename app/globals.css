@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 @theme {
-  --color-irma-naranja: #ff532b;
-  --color-irma-verde: #1f3529;
-  --color-irma-crema: #f5f0eb;
+  --color-irma-naranja: #fa3c13;
+  --color-irma-verde: #0b3225;
+  --color-irma-crema: #f3f7e0;
   --color-irma-blanco: #ffffff;
   --color-irma-negro: #000000;
 
@@ -30,8 +30,9 @@
 }
 
 @theme inline {
-  --font-sans: var(--font-inter);
-  --font-display: var(--font-anton);
+  --font-sans: var(--font-degular);
+  --font-display: var(--font-degular);
+  --font-logo: var(--font-highrise);
 }
 
 html {
@@ -39,7 +40,7 @@ html {
 }
 
 .label-tag {
-  @apply inline-block -rotate-2 px-[0.6em] py-[0.2em] font-bold uppercase;
+  @apply inline-block -rotate-2 px-[0.6em] py-[0.2em] font-black uppercase;
 }
 
 .label-tag-verde {

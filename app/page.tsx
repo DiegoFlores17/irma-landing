@@ -3,6 +3,7 @@ import Cover from "@/components/Cover";
 import Footer from "@/components/Footer";
 import Hero from "@/components/Hero";
 import Sabores from "@/components/Sabores";
+import SixPack from "@/components/SixPack";
 import Slogan from "@/components/Slogan";
 
 export default function Home() {
@@ -13,6 +14,7 @@ export default function Home() {
       <Beneficios />
       <Hero />
       <Sabores />
+      <SixPack />
       <Footer />
     </>
   );
