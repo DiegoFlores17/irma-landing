@@ -20,7 +20,7 @@ export default function Cover() {
           width={5022}
           height={6725}
           priority
-          className="h-[25vh] w-auto sm:h-[30vh]"
+          className="h-[25vh] w-auto sm:h-[60vh]"
         />
       </motion.div>
     </section>
